@@ -4,7 +4,7 @@
 
 ## Product Context
 
-AuthCheck is a web dashboard (Next.js + Tailwind CSS) that helps sneaker collectors and buyers verify whether an item they've received is authentic or counterfeit. The user selects the Sneakers category, enters the product name and model, uploads 5–8 photos of all angles and barcodes via drag-and-drop or file picker, and receives a verdict — Authentic, Likely Fake, or Inconclusive — with a confidence percentage, an itemized check table, and a plain-English next step. No accounts. No stored data. Results in under 30 seconds. Accessible via browser — no app install required.
+AuthCheck is a web dashboard (Next.js, styled with inline styles) that helps sneaker collectors and buyers verify whether an item they've received is authentic or counterfeit. The user selects the Sneakers category, enters the product name and model, uploads 5–8 photos of all angles and barcodes via drag-and-drop or file picker, and receives a verdict — Authentic, Likely Fake, or Inconclusive — with a confidence percentage, an itemized check table, and a plain-English next step. No accounts. No stored data. Results in under 30 seconds. Accessible via browser — no app install required.
 
 **Core user flow:**
 1. Home — click "Authenticate an Item"
